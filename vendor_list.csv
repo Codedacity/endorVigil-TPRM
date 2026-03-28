@@ -1,0 +1,11 @@
+﻿ID,vendor_name,url,criticality,contact email
+1,Vanda,http://vanda.ai,High,security@vanda.ai
+2,OpraGRC,https://opraGRC.com,High,info@opragrc.com
+3,Leniux,http://lenius.com,Medium,customer@leniux.com
+4,Pishon,http://pishon.ai,Low,services@pishon.ai
+5,Blesson,https://blesson.com,high,blosson@blesson.com
+6,Koldami,http://httpbin.org/status/404,Medium,people@koldami.org
+7,Omogee,http://omogee.org,Low,today@omogee.org
+8,Mcloko,https://mcloko.mc.venture,Medium,attention@mcloko.mc.venture
+9,Gaski,http://gaski.com,High,gaski@gaski.com
+10,Copato,https://copato.ss,Low,capato23@copato.ss
